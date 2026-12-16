@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-15T09:56:03.688Z",
-  "total": 422,
+  "lastUpdated": "2026-12-16T05:49:15.793Z",
+  "total": 423,
   "totalWithSetlist": 228,
   "setlists": [
+    {
+      "id": "7b7c0264",
+      "date": "2026-12-18",
+      "venue": "The Triffid",
+      "city": "Brisbane",
+      "state": "Queensland",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -27.4679357321901,
+      "lng": 153.028092384338,
+      "tour": "The Pizzas ‘Merry Crustmas’ Annual Christmas Show",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/the-triffid-brisbane-australia-7b7c0264.html",
+      "songs": []
+    },
     {
       "id": "5b7c1fd0",
       "date": "2026-11-28",

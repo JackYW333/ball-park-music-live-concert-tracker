@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-17T17:50:58.091Z",
-  "total": 423,
-  "totalWithSetlist": 228,
+  "lastUpdated": "2026-12-18T17:36:20.219Z",
+  "total": 424,
+  "totalWithSetlist": 229,
   "setlists": [
+    {
+      "id": "37ddd97",
+      "date": "2026-12-20",
+      "venue": "Corner Hotel",
+      "city": "Melbourne",
+      "state": "Victoria",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -37.8139965641595,
+      "lng": 144.963322877884,
+      "tour": "The Pizzas ‘Merry Crustmas’ Annual Christmas Show",
+      "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/corner-hotel-melbourne-australia-37ddd97.html",
+      "songs": []
+    },
     {
       "id": "7b7c0264",
       "date": "2026-12-18",
@@ -15,7 +29,142 @@
       "lng": 153.028092384338,
       "tour": "The Pizzas ‘Merry Crustmas’ Annual Christmas Show",
       "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/the-triffid-brisbane-australia-7b7c0264.html",
-      "songs": []
+      "songs": [
+        {
+          "name": "Mala femmina",
+          "tape": true,
+          "encore": 0,
+          "cover": {
+            "name": "Jerry Vale"
+          },
+          "info": null
+        },
+        {
+          "name": "That's Amore",
+          "tape": false,
+          "encore": 0,
+          "cover": {
+            "name": "Dean Martin"
+          },
+          "info": null
+        },
+        {
+          "name": "I Feel Nothing",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "She Only Loves Me When I'm There",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Preceded by Sam ordering pizza from Domino's"
+        },
+        {
+          "name": "The Cane",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Live debut"
+        },
+        {
+          "name": "Exactly How You Are",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Christmas Time Is the Best Time of the Year",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "With elements of 'Greased Lightning'"
+        },
+        {
+          "name": "Luck Runs Out",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Live debut"
+        },
+        {
+          "name": "Cherub",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Peppy",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Preceded by pizza being delivered to the venue and handed out to the audience"
+        },
+        {
+          "name": "Please Don’t Move to Melbourne",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The New Me Starts Tomorrow",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Fence Sitter",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Hands Off My Body",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Everybody Hurts",
+          "tape": false,
+          "encore": 0,
+          "cover": {
+            "name": "R.E.M."
+          },
+          "info": null
+        },
+        {
+          "name": "Sad Rude Future Dude",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "iFly",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "All I Want for Christmas Is You",
+          "tape": true,
+          "encore": 1,
+          "cover": {
+            "name": "Mariah Carey"
+          },
+          "info": null
+        }
+      ]
     },
     {
       "id": "5b7c1fd0",

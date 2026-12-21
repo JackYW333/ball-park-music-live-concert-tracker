@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-20T17:06:39.553Z",
+  "lastUpdated": "2026-12-21T20:58:40.717Z",
   "total": 424,
-  "totalWithSetlist": 229,
+  "totalWithSetlist": 230,
   "setlists": [
     {
       "id": "37ddd97",
@@ -15,7 +15,149 @@
       "lng": 144.963322877884,
       "tour": "The Pizzas ‘Merry Crustmas’ Annual Christmas Show",
       "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/corner-hotel-melbourne-australia-37ddd97.html",
-      "songs": []
+      "songs": [
+        {
+          "name": "Mala femmina",
+          "tape": true,
+          "encore": 0,
+          "cover": {
+            "name": "Jerry Vale"
+          },
+          "info": null
+        },
+        {
+          "name": "That's Amore",
+          "tape": false,
+          "encore": 0,
+          "cover": {
+            "name": "Dean Martin"
+          },
+          "info": null
+        },
+        {
+          "name": "I Feel Nothing",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "She Only Loves Me When I'm There",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Preceded by “Tony Pepperoni” ordering Pizza"
+        },
+        {
+          "name": "The Cane",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Unreleased"
+        },
+        {
+          "name": "Exactly How You Are",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Christmas Time Is the Best Time of the Year",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "With “O Come All Ye Faithful” Snippet"
+        },
+        {
+          "name": "Luck Runs Out",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Unreleased"
+        },
+        {
+          "name": "Cherub",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Preceded by Pizza Order arriving, and throw into the audience"
+        },
+        {
+          "name": "Peppy",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "You Are A Wanker",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": "Impromptu Song based on Audience screaming at the Band"
+        },
+        {
+          "name": "Please Don’t Move to Melbourne",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "The New Me Starts Tomorrow",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Fence Sitter",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Hands Off My Body",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "Good Riddance (Time of Your Life)",
+          "tape": false,
+          "encore": 0,
+          "cover": {
+            "name": "Green Day"
+          },
+          "info": "Impromptu Cover"
+        },
+        {
+          "name": "Sad Rude Future Dude",
+          "tape": false,
+          "encore": 0,
+          "cover": null,
+          "info": null
+        },
+        {
+          "name": "iFly",
+          "tape": false,
+          "encore": 1,
+          "cover": null,
+          "info": "Stripped Back"
+        },
+        {
+          "name": "All I Want for Christmas Is You",
+          "tape": true,
+          "encore": 1,
+          "cover": {
+            "name": "Mariah Carey"
+          },
+          "info": null
+        }
+      ]
     },
     {
       "id": "7b7c0264",

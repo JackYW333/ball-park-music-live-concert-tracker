@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:53:41.731Z",
+  "lastUpdated": "2026-12-24T18:35:21.615Z",
   "total": 424,
   "totalWithSetlist": 230,
   "setlists": [
@@ -46,14 +46,14 @@
           "tape": false,
           "encore": 0,
           "cover": null,
-          "info": "Preceded by “Tony Pepperoni” ordering Pizza"
+          "info": "Preceded by Sam (aka Tony Pepperoni) ordering Pizza"
         },
         {
           "name": "The Cane",
           "tape": false,
           "encore": 0,
           "cover": null,
-          "info": "Unreleased"
+          "info": null
         },
         {
           "name": "Exactly How You Are",
@@ -67,21 +67,21 @@
           "tape": false,
           "encore": 0,
           "cover": null,
-          "info": "With “O Come All Ye Faithful” Snippet"
+          "info": "With snippet of 'O Come All Ye Faithful'"
         },
         {
           "name": "Luck Runs Out",
           "tape": false,
           "encore": 0,
           "cover": null,
-          "info": "Unreleased"
+          "info": null
         },
         {
           "name": "Cherub",
           "tape": false,
           "encore": 0,
           "cover": null,
-          "info": "Preceded by Pizza Order arriving, and thrown into the audience"
+          "info": "Preceded by the pizza order arriving, and being thrown into the audience"
         },
         {
           "name": "Peppy",
@@ -89,13 +89,6 @@
           "encore": 0,
           "cover": null,
           "info": null
-        },
-        {
-          "name": "You Are A Wanker",
-          "tape": false,
-          "encore": 0,
-          "cover": null,
-          "info": "Impromptu Song based on Audience screaming at the Band"
         },
         {
           "name": "Please Don’t Move to Melbourne",
@@ -132,7 +125,7 @@
           "cover": {
             "name": "Green Day"
           },
-          "info": "Impromptu Cover"
+          "info": "Impromptu cover"
         },
         {
           "name": "Sad Rude Future Dude",
@@ -146,7 +139,7 @@
           "tape": false,
           "encore": 1,
           "cover": null,
-          "info": "Stripped Back"
+          "info": null
         },
         {
           "name": "All I Want for Christmas Is You",

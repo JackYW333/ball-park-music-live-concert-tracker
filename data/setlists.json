@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-27T17:56:31.472Z",
-  "total": 424,
+  "lastUpdated": "2026-12-28T22:15:26.248Z",
+  "total": 425,
   "totalWithSetlist": 230,
   "setlists": [
+    {
+      "id": "4b7c1fca",
+      "date": "2026-12-30",
+      "venue": "Redbanks",
+      "city": "Nugent",
+      "state": "Tasmania",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -42.71718,
+      "lng": 147.75224,
+      "tour": null,
+      "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/redbanks-nugent-australia-4b7c1fca.html",
+      "songs": []
+    },
     {
       "id": "37ddd97",
       "date": "2026-12-20",

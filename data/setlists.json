@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-28T22:15:26.248Z",
-  "total": 425,
+  "lastUpdated": "2026-12-29T19:49:30.838Z",
+  "total": 426,
   "totalWithSetlist": 230,
   "setlists": [
+    {
+      "id": "437c1fcf",
+      "date": "2026-12-31",
+      "venue": "The Farm",
+      "city": "Kernot",
+      "state": "Victoria",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -38.43333,
+      "lng": 145.6,
+      "tour": null,
+      "setlistFmUrl": "https://www.setlist.fm/setlist/ball-park-music/2026/the-farm-kernot-australia-437c1fcf.html",
+      "songs": []
+    },
     {
       "id": "4b7c1fca",
       "date": "2026-12-30",
